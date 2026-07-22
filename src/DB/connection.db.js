@@ -4,9 +4,9 @@ export const connectdb = async()=>{
     try {
         const  result = await mongoose.connect(process.env.DB_URI)
         await UserModel.syncIndexes()
-        console.log(" db connected successfully");
+        console.log("DB connected successfully 👌");
         
     } catch (error) {
-        console.log("fail");
+        console.log("fail to connect ");
     }
 }
